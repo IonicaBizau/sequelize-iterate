@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Iterate the records in a model.
 
 #### Params
-
 - **Object** `options`: An object with the following properties:     - `model`: The Sequelize model to iterate over.
     - `batch_size`: The number of records to process in each batch (default: 100).
     - `beforeQuery`: A function that is called before each query, allowing you to modify the query object (default: an empty function).
